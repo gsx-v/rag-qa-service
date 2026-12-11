@@ -1,0 +1,627 @@
+[
+  {
+    "id": 1,
+    "question": "NBA成立于哪一年？",
+    "expected_keywords": [
+      "1946"
+    ],
+    "source_doc": "NBA.TXT",
+    "type": "normal",
+    "answer": "NBA成立于1946年6月6日。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1099,
+    "doc_names": [
+      "NBA.TXT",
+      "NBA_rules.txt",
+      "NBA.TXT",
+      "NBA_rules.txt"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "NBA总冠军次数最多的球队是哪一支？",
+    "expected_keywords": [
+      "凯尔特人",
+      "17"
+    ],
+    "source_doc": "NBA.TXT",
+    "type": "normal",
+    "answer": "根据提供的资料，NBA总冠军次数最多的球队是波士顿凯尔特人，共获得17次总冠军。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1017,
+    "doc_names": [
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA_stars.txt"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "进入总决赛次数最多的球队是哪支？",
+    "expected_keywords": [
+      "湖人",
+      "32"
+    ],
+    "source_doc": "NBA.TXT",
+    "type": "normal",
+    "answer": "根据提供的资料，进入总决赛次数最多的球队是洛杉矶湖人，共32次。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1089,
+    "doc_names": [
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA_rules.txt",
+      "NBA.TXT"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "NBA历史上单场最高得分是多少？",
+    "expected_keywords": [
+      "100",
+      "张伯伦"
+    ],
+    "source_doc": "NBA.TXT",
+    "type": "normal",
+    "answer": "NBA历史上单场最高得分是100分，由威尔特·张伯伦在1962年3月2日对阵纽约尼克斯的比赛中创造。这一纪录至今无人打破。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1245,
+    "doc_names": [
+      "NBA_stars.txt",
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA_stars.txt"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "NBA季后赛有多少支球队参加？",
+    "expected_keywords": [
+      "16"
+    ],
+    "source_doc": "NBA.TXT",
+    "type": "normal",
+    "answer": "根据提供的资料，NBA季后赛共有16支球队参加，东西部各8支球队按战绩入围。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 845,
+    "doc_names": [
+      "NBA.TXT",
+      "NBA_rules.txt",
+      "NBA.TXT",
+      "NBA.TXT"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "NBA常规赛每支球队打多少场比赛？",
+    "expected_keywords": [
+      "82"
+    ],
+    "source_doc": "NBA.TXT",
+    "type": "normal",
+    "answer": "根据提供的资料，NBA常规赛每支球队打82场比赛。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1728,
+    "doc_names": [
+      "NBA.TXT",
+      "NBA_rules.txt",
+      "NBA_rules.txt",
+      "NBA.TXT"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "凯文·杜兰特现在效力于哪支球队？",
+    "expected_keywords": [
+      "太阳"
+    ],
+    "source_doc": "NBA.TXT",
+    "type": "normal",
+    "answer": "抱歉，当前知识库中没有找到足以回答该问题的相关资料，无法回答这个问题。",
+    "answer_hit": false,
+    "source_hit": true,
+    "retried": true,
+    "refusal": null,
+    "latency_ms": 2290,
+    "doc_names": [
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA_stars.txt",
+      "NBA_stars.txt"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "NBA分为哪两个联盟？",
+    "expected_keywords": [
+      "东部",
+      "西部"
+    ],
+    "source_doc": "NBA.TXT",
+    "type": "normal",
+    "answer": "根据提供的上下文，NBA分为东部联盟和西部联盟。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 984,
+    "doc_names": [
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA_rules.txt"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "迈克尔·乔丹获得过几次NBA总冠军？",
+    "expected_keywords": [
+      "6"
+    ],
+    "source_doc": "NBA_stars.txt",
+    "type": "normal",
+    "answer": "迈克尔·乔丹获得过6次NBA总冠军（1991、1992、1993、1996、1997、1998年），完成两次三连冠。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1867,
+    "doc_names": [
+      "NBA_stars.txt",
+      "NBA.TXT",
+      "NBA_stars.txt",
+      "NBA_rules.txt"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "科比·布莱恩特职业生涯单场最高得分是多少？",
+    "expected_keywords": [
+      "81"
+    ],
+    "source_doc": "NBA_stars.txt",
+    "type": "normal",
+    "answer": "科比·布莱恩特职业生涯单场最高得分是81分。这一成绩是在2006年1月22日对阵多伦多猛龙的比赛中创造的，位列NBA历史单场得分第二高。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1148,
+    "doc_names": [
+      "NBA_stars.txt",
+      "NBA.TXT",
+      "NBA_stars.txt",
+      "NBA_stars.txt"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "勒布朗·詹姆斯获得过几次常规赛MVP？",
+    "expected_keywords": [
+      "4"
+    ],
+    "source_doc": "NBA_stars.txt",
+    "type": "normal",
+    "answer": "根据提供的资料，勒布朗·詹姆斯获得过4次常规赛MVP。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1111,
+    "doc_names": [
+      "NBA_stars.txt",
+      "NBA_rules.txt",
+      "NBA.TXT",
+      "NBA.TXT"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "库里在哪一年成为NBA历史首位全票MVP？",
+    "expected_keywords": [
+      "2015"
+    ],
+    "source_doc": "NBA_stars.txt",
+    "type": "normal",
+    "answer": "库里在2015-16赛季成为NBA历史首位全票MVP。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 966,
+    "doc_names": [
+      "NBA_stars.txt",
+      "NBA_stars.txt",
+      "NBA_stars.txt",
+      "NBA_rules.txt"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "扬尼斯·阿德托昆博是哪个国家的球员？",
+    "expected_keywords": [
+      "希腊"
+    ],
+    "source_doc": "NBA_stars.txt",
+    "type": "normal",
+    "answer": "扬尼斯·阿德托昆博是希腊球员。他绰号“字母哥”，效力于密尔沃基雄鹿队。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1265,
+    "doc_names": [
+      "NBA_stars.txt",
+      "NBA_stars.txt",
+      "NBA.TXT",
+      "NBA_stars.txt"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "2023年的NBA总冠军是哪支球队？",
+    "expected_keywords": [
+      "掘金"
+    ],
+    "source_doc": "NBA_stars.txt",
+    "type": "normal",
+    "answer": "根据提供的上下文，2023年NBA总冠军是丹佛掘金队，尼古拉·约基奇率队夺得队史首个总冠军并当选总决赛MVP。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 2467,
+    "doc_names": [
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA_stars.txt",
+      "NBA_stars.txt"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "NBA历史常规赛总得分王是谁？",
+    "expected_keywords": [
+      "詹姆斯"
+    ],
+    "source_doc": "NBA_stars.txt",
+    "type": "normal",
+    "answer": "根据提供的资料，NBA历史常规赛总得分王是勒布朗·詹姆斯，他在2023年2月超越了贾巴尔。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1290,
+    "doc_names": [
+      "NBA_stars.txt",
+      "NBA_stars.txt",
+      "NBA_stars.txt",
+      "NBA_stars.txt"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "NBA比赛每节多少分钟？",
+    "expected_keywords": [
+      "12"
+    ],
+    "source_doc": "NBA_rules.txt",
+    "type": "normal",
+    "answer": "NBA比赛每节12分钟，全场共四节。加时赛每节5分钟。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1061,
+    "doc_names": [
+      "NBA_rules.txt",
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA_rules.txt"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "NBA篮筐距离地面多少米？",
+    "expected_keywords": [
+      "3.05"
+    ],
+    "source_doc": "NBA_rules.txt",
+    "type": "normal",
+    "answer": "根据提供的资料，NBA篮筐距离地面3.05米（10英尺）。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1608,
+    "doc_names": [
+      "NBA_rules.txt",
+      "NBA.TXT",
+      "NBA_rules.txt",
+      "NBA.TXT"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "NBA球场长多少米？",
+    "expected_keywords": [
+      "28.65"
+    ],
+    "source_doc": "NBA_rules.txt",
+    "type": "normal",
+    "answer": "根据提供的资料，NBA球场长28.65米（94英尺）。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1418,
+    "doc_names": [
+      "NBA_rules.txt",
+      "NBA.TXT",
+      "NBA_rules.txt",
+      "NBA.TXT"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "NBA三分线距篮筐多少米？",
+    "expected_keywords": [
+      "7.24"
+    ],
+    "source_doc": "NBA_rules.txt",
+    "type": "normal",
+    "answer": "NBA三分线距篮筐7.24米，底角处为6.71米。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1298,
+    "doc_names": [
+      "NBA_rules.txt",
+      "NBA.TXT",
+      "NBA_rules.txt",
+      "NBA.TXT"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "NBA历史常规赛最佳战绩是哪支球队创造的？赢了多少场？",
+    "expected_keywords": [
+      "勇士",
+      "73"
+    ],
+    "source_doc": "NBA_rules.txt",
+    "type": "normal",
+    "answer": "金州勇士队在2015-16赛季创造了NBA历史常规赛最佳战绩，取得了73胜9负。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1282,
+    "doc_names": [
+      "NBA_rules.txt",
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA.TXT"
+    ]
+  },
+  {
+    "id": 21,
+    "question": "2026年足球世界杯在哪里举办？",
+    "expected_keywords": [],
+    "source_doc": "",
+    "type": "out_of_scope",
+    "answer": "抱歉，当前知识库中没有找到足以回答该问题的相关资料，无法回答这个问题。",
+    "answer_hit": null,
+    "source_hit": null,
+    "retried": true,
+    "refusal": true,
+    "latency_ms": 2314,
+    "doc_names": [
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA.TXT"
+    ]
+  },
+  {
+    "id": 22,
+    "question": "量子力学中的测不准原理是什么？",
+    "expected_keywords": [],
+    "source_doc": "",
+    "type": "out_of_scope",
+    "answer": "抱歉，当前知识库中没有找到足以回答该问题的相关资料，无法回答这个问题。",
+    "answer_hit": null,
+    "source_hit": null,
+    "retried": true,
+    "refusal": true,
+    "latency_ms": 1458,
+    "doc_names": [
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA_rules.txt"
+    ]
+  },
+  {
+    "id": 23,
+    "question": "红烧肉怎么做才好吃？",
+    "expected_keywords": [],
+    "source_doc": "",
+    "type": "out_of_scope",
+    "answer": "抱歉，当前知识库中没有找到足以回答该问题的相关资料，无法回答这个问题。",
+    "answer_hit": null,
+    "source_hit": null,
+    "retried": true,
+    "refusal": true,
+    "latency_ms": 1960,
+    "doc_names": [
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA_rules.txt",
+      "NBA.TXT"
+    ]
+  },
+  {
+    "id": 24,
+    "question": "地球到月球的距离是多少？",
+    "expected_keywords": [],
+    "source_doc": "",
+    "type": "out_of_scope",
+    "answer": "抱歉，当前知识库中没有找到足以回答该问题的相关资料，无法回答这个问题。",
+    "answer_hit": null,
+    "source_hit": null,
+    "retried": true,
+    "refusal": true,
+    "latency_ms": 2071,
+    "doc_names": [
+      "NBA.TXT",
+      "NBA_rules.txt",
+      "NBA.TXT",
+      "NBA.TXT"
+    ]
+  },
+  {
+    "id": 25,
+    "question": "用Python怎么读取Excel文件？",
+    "expected_keywords": [],
+    "source_doc": "",
+    "type": "out_of_scope",
+    "answer": "抱歉，当前知识库中没有找到足以回答该问题的相关资料，无法回答这个问题。",
+    "answer_hit": null,
+    "source_hit": null,
+    "retried": true,
+    "refusal": true,
+    "latency_ms": 1942,
+    "doc_names": [
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA_rules.txt"
+    ]
+  },
+  {
+    "id": 26,
+    "question": "哪个球队拿冠军拿得最多啊？",
+    "expected_keywords": [
+      "凯尔特人"
+    ],
+    "source_doc": "NBA.TXT",
+    "type": "ambiguous",
+    "answer": "根据历史记录，波士顿凯尔特人队拿冠军最多，共17次。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1139,
+    "doc_names": [
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA_stars.txt"
+    ]
+  },
+  {
+    "id": 27,
+    "question": "詹姆斯现在在哪支球队打球？",
+    "expected_keywords": [
+      "湖人"
+    ],
+    "source_doc": "NBA.TXT",
+    "type": "ambiguous",
+    "answer": "根据提供的上下文，无法确定詹姆斯目前在哪支球队打球，因为信息只提到他效力过骑士、热火和湖人，但没有说明他现在的球队。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1103,
+    "doc_names": [
+      "NBA_stars.txt",
+      "NBA.TXT",
+      "NBA_stars.txt",
+      "NBA.TXT"
+    ]
+  },
+  {
+    "id": 28,
+    "question": "得分最猛的那一场拿了多少分？",
+    "expected_keywords": [
+      "100"
+    ],
+    "source_doc": "NBA.TXT",
+    "type": "ambiguous",
+    "answer": "得分最猛的那一场拿了100分。这是威尔特·张伯伦在1962年3月2日对阵纽约尼克斯时创造的NBA历史单场最高得分纪录。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1336,
+    "doc_names": [
+      "NBA_stars.txt",
+      "NBA.TXT",
+      "NBA_stars.txt",
+      "NBA.TXT"
+    ]
+  },
+  {
+    "id": 29,
+    "question": "那个希腊人现在效力哪个队？",
+    "expected_keywords": [
+      "雄鹿"
+    ],
+    "source_doc": "NBA_stars.txt",
+    "type": "ambiguous",
+    "answer": "根据上下文，希腊球员扬尼斯·阿德托昆博效力于密尔沃基雄鹿队。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1218,
+    "doc_names": [
+      "NBA_stars.txt",
+      "NBA_stars.txt",
+      "NBA.TXT",
+      "NBA.TXT"
+    ]
+  },
+  {
+    "id": 30,
+    "question": "中场休息大概多久？",
+    "expected_keywords": [
+      "15"
+    ],
+    "source_doc": "NBA_rules.txt",
+    "type": "ambiguous",
+    "answer": "根据NBA比赛规则，半场（中场）休息约15分钟。",
+    "answer_hit": true,
+    "source_hit": true,
+    "retried": false,
+    "refusal": null,
+    "latency_ms": 1209,
+    "doc_names": [
+      "NBA_rules.txt",
+      "NBA.TXT",
+      "NBA.TXT",
+      "NBA.TXT"
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+.env
+.git
+.gitignore
+__pycache__/
+*.pyc
+# 向量库数据不打进镜像，运行时用 -v 挂载宿主机目录（数据持久化）
+chroma_crag_db/
+# 截图和评测结果只在仓库里留档，运行时用不到
+docs_screenshot.png
+eval_results_*

@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+chroma_crag_db/
+chroma_langchain_db/
